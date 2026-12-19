@@ -81,7 +81,7 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend stack"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate,spring data jpa" height="50" alt="Backend stack"/>
 
 <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="40" />
 <img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
