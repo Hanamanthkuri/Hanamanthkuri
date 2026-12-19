@@ -6,7 +6,7 @@
 <!-- HERO BANNER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=220&section=header&text=Hanamanth%20Bheemappa%20Kuri&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descColor=7B61FF" width="100%" alt="Profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=220&section=header&text=Hanamanth%20Kuri&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descColor=7B61FF" width="100%" alt="Profile banner"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Hanamanthkuri">
