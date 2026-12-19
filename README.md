@@ -66,55 +66,69 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 <!-- TECHNICAL SKILLS                                              -->
 <!-- ============================================================ -->
 
+
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+<table>
+<tr>
+<td valign="top" width="50%">
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00D9FF" height="40" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="40" />
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" height="40" />
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00D9FF" height="40" />
+**Languages**
 
-<br/>
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=openjdk&logoColor=00D9FF" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=postgresql&logoColor=00D9FF" height="45" />
 
-### Backend Development
+</td>
+<td valign="top" width="50%">
 
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Hibernate-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" height="40" />
-<img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00D9FF" height="40" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00D9FF" height="40" />
+**Frontend**
 
-<br/>
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="45" />
 
-### Frontend Development
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="40" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="40" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="40" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="40" />
+**Backend**
 
-<br/>
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=fastapi&logoColor=00D9FF" height="45" />
 
-### Database
+</td>
+<td valign="top" width="50%">
 
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="40" />
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" height="40" />
+**Databases**
 
-<br/>
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" height="45" />
 
-### Developer Tools
+</td>
+</tr>
+<tr>
+<td valign="top" width="100%" colspan="2">
 
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="40" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" height="40" />
-<img src="https://img.shields.io/badge/Maven-0D1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36" height="40" />
-<img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" height="40" />
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" height="40" />
-<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="40" />
-<img src="https://img.shields.io/badge/Eclipse-0D1117?style=for-the-badge&logo=eclipseide&logoColor=2C2255" height="40" />
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" height="40" />
+**Tools & Platforms**
+
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=intellijidea&logoColor=FFFFFF" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=eclipseide&logoColor=FFFFFF" height="45" />
+<img src="https://img.shields.io/badge/-%20-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" height="45" />
+
+</td>
+</tr>
+</table>
 <!-- ============================================================ -->
 <!-- FEATURED PROJECTS                                             -->
 <!-- ============================================================ -->
