@@ -39,13 +39,14 @@ I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing
 
 ## Technical Skills
 
-**Programming Languages**
+**Programming**
 
 <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5FF" height="32" />
 <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="32" />
 <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F5FF" height="32" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" height="32" />
 
-**Backend Development**
+**Backend**
 
 <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="32" />
 <img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="32" />
@@ -55,18 +56,18 @@ I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing
 <img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00F5FF" height="32" />
 <img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5FF" height="32" />
 
-**Frontend Development**
+**Frontend**
 
+<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="32" />
 <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="32" />
 <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="32" />
 <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="32" />
-<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="32" />
 
 **Database**
 
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="32" />
 
-**Development Tools**
+**Tools**
 
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="32" />
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" height="32" />
@@ -75,6 +76,8 @@ I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" height="32" />
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="32" />
 
+<br/>
+
 ## Featured Projects
 
 ### 🚀 FLOWDOC – Enterprise Document Management & Approval System
@@ -82,15 +85,14 @@ I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing
 
 An enterprise-grade document management platform with secure authentication, role-based access control, and multi-level approval workflows.
 
-**Tech Stack:** Java · Spring Boot · Spring Security · React.js · MySQL · Spring Data JPA · Hibernate · REST APIs
+**Tech Stack:** Java · Spring Boot · Spring Security · React.js · MySQL · Hibernate · REST APIs
 
 **Key Features:**
-- Secure authentication and role-based access control
+- Role-based access control
 - Document management with version tracking
 - Multi-level approval workflows
 - Department management
 - Audit logs
-- REST API architecture
 
 🔗 [View Repository](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
 
@@ -103,11 +105,10 @@ A real-time computer vision system that detects driver drowsiness using facial l
 **Tech Stack:** Python · OpenCV · MediaPipe
 
 **Key Features:**
-- Facial landmark detection
-- Eye Aspect Ratio (EAR) calculation
-- Baseline calibration
-- Eye-closure monitoring
-- Drowsiness alert system
+- Real-time webcam monitoring
+- Eye-closure detection
+- Eye Aspect Ratio (EAR)
+- Alert notifications
 
 🔗 [View Repository](https://github.com/Hanamanthkuri/Driver-Drowsiness-Detection-System)
 
@@ -131,14 +132,6 @@ A front-end e-commerce project built to practice core web development concepts.
 
 🔗 [View Repository](https://github.com/Hanamanthkuri/E-commerce-learning)
 
----
-
-### 🔗 Social Network Analysis
-
-A project exploring network analysis concepts and techniques.
-
-🔗 [View Repository](https://github.com/Hanamanthkuri/Social-Network-Analysis)
-
 <br/>
 
 ## GitHub Statistics
@@ -160,12 +153,13 @@ A project exploring network analysis concepts and techniques.
 
 <br/>
 
-## Currently Learning
+## Currently Learning & Career Goals
 
 - Advanced Spring Security implementations
 - Microservices architecture with Spring Boot
 - Deployment and CI/CD practices for full stack applications
 - System design fundamentals for scalable backend systems
+- Long-term goal: become a skilled Java Full Stack Developer building scalable, secure, enterprise-level software
 
 <br/>
 
