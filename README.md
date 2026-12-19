@@ -41,41 +41,39 @@ I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing
 
 **Programming Languages**
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5FF" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5FF" height="32" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="32" />
+<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F5FF" height="32" />
 
 **Backend Development**
 
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Hibernate-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" />
-<img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00F5FF" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="32" />
+<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="32" />
+<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" height="32" />
+<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="32" />
+<img src="https://img.shields.io/badge/Hibernate-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" height="32" />
+<img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00F5FF" height="32" />
+<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5FF" height="32" />
 
 **Frontend Development**
 
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="32" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="32" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="32" />
+<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="32" />
 
 **Database**
 
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="32" />
 
 **Development Tools**
 
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" />
-<img src="https://img.shields.io/badge/Maven-0D1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36" />
-<img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" />
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" />
-<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
-
-<br/>
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="32" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" height="32" />
+<img src="https://img.shields.io/badge/Maven-0D1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36" height="32" />
+<img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" height="32" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" height="32" />
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="32" />
 
 ## Featured Projects
 
