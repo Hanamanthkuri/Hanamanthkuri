@@ -70,8 +70,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,python,mysql" height="50" alt="Programming languages"/>
-
 <img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00D9FF" height="40" />
 <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="40" />
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" height="40" />
@@ -80,8 +78,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 <br/>
 
 ### Backend Development
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend stack"/>
 
 <img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="40" />
 <img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
@@ -95,8 +91,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,html,css,js" height="50" alt="Frontend stack"/>
-
 <img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="40" />
 <img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="40" />
 <img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="40" />
@@ -106,15 +100,11 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql" height="50" alt="Database"/>
-
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="40" />
 
 <br/>
 
 ### Developer Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode" height="50" alt="Developer tools"/>
 
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="40" />
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" height="40" />
@@ -122,8 +112,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" height="40" />
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" height="40" />
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="40" />
-
-<br/>
 
 <!-- ============================================================ -->
 <!-- FEATURED PROJECTS                                             -->
