@@ -1,272 +1,199 @@
-\<!-- ====================================================== -->
+<div align="center">
 
-\<!--                 PREMIUM GITHUB PROFILE                -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=Hanamanth%20Bheemappa%20Kuri&fontSize=42&fontColor=00F5FF&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descAlign=50" width="100%"/>
 
-\<!-- ====================================================== -->
+<a href="https://github.com/Hanamanthkuri">
+  <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=000000" />
+</a>
+<a href="https://portfolio-coder-1bb4.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-0D1117?style=for-the-badge&logo=vercel&logoColor=00F5FF&labelColor=000000" />
+</a>
+<a href="https://www.linkedin.com/feed/foryou/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=000000" />
+</a>
+<a href="mailto:hanamanthkuri18@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=000000" />
+</a>
 
-\<div align="center">
+<br/>
 
-\<!-- HEADER BANNER -->
+<a href="https://github.com/Hanamanthkuri">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Scalable+Enterprise+Applications;MCA+Student+%40+Amity+University+Bengaluru" alt="Typing SVG" />
+</a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=HANAMANTH%20KURI&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20%7C%20Software%20Engineer&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=220\&section=header\&text=HANAMANTH%20KURI\&fontSize=45\&fontColor=ffffff\&fontAlignY=38\&desc=Java%20Full%20Stack%20Developer%20%7C%20Software%20Engineer\&descAlignY=58\&descSize=17)" width="100%" />
+</div>
 
-\<!-- TYPING ANIMATION -->
+<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Enterprise+Software+Solutions;Passionate+About+Backend+Development;Learning%2C+Building+%26+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=700\&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Enterprise+Software+Solutions;Passionate+About+Backend+Development;Learning%2C+Building+%26+Growing+Every+Day)" alt="Typing SVG" />
+## About Me
 
-\<br/>
+I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer currently pursuing my **Master of Computer Applications (MCA)** at **Amity University Bengaluru**.
 
-\<!-- PROFILE LINKS -->
+- 🔭 I build scalable, secure, enterprise-level applications using **Java, Spring Boot, and React.js**
+- 🌱 Currently strengthening my skills in **Spring Security, REST API design, and database optimization**
+- 🎯 Career Goal: Become a skilled Java Full Stack Developer building production-grade software systems
+- 📫 Reach me at **hanamanthkuri18@gmail.com**
+- 🌐 Portfolio: [portfolio-coder-1bb4.vercel.app](https://portfolio-coder-1bb4.vercel.app/)
 
-\<a href="[https://github.com/Hanamanthkuri](https://github.com/Hanamanthkuri)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/Hanamanthkuri?tab=repositories](https://github.com/Hanamanthkuri?tab=repositories)">
-\<img src="[https://img.shields.io/badge/Projects-2ea44f?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Projects-2ea44f?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://portfolio-coder-1bb4.vercel.app/](https://portfolio-coder-1bb4.vercel.app/)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-\</a>
-\<a href="[https://www.linkedin.com/feed/foryou/](https://www.linkedin.com/feed/foryou/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
+<br/>
 
-\</div>
+## Technical Skills
 
----
+**Programming Languages**
 
-\<!-- ABOUT ME -->
+<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00F5FF" />
 
-## 👨‍💻 About Me
+**Backend Development**
 
-Hello! I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer and MCA student at **Amity University Bengaluru**.
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" />
+<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" />
+<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" />
+<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" />
+<img src="https://img.shields.io/badge/Hibernate-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" />
+<img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00F5FF" />
 
-I'm passionate about designing and developing scalable web applications, secure REST APIs, and enterprise-oriented software solutions.
+**Frontend Development**
 
-- 🎓 Pursuing Master of Computer Applications (MCA).
-- 💻 Focused on Java Backend and Full Stack Development.
-- 🌱 Currently learning Spring Boot, Spring Security, React.js and advanced Java concepts.
-- 🔭 Working on **FLOWDOC – Enterprise Document Management & Approval System**.
-- 🛠️ Interested in clean code, object-oriented programming, backend architecture and software engineering.
-- 🎯 Goal: Become a skilled Software Engineer and build impactful applications.
-- 🌐 Portfolio: [Visit My Portfolio](https://portfolio-coder-1bb4.vercel.app/)
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" />
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" />
 
----
+**Database**
 
-\<!-- TECHNICAL SKILLS -->
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" />
 
-## 🧰 Technical Skills
+**Development Tools**
 
-### 💻 Programming Languages
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF" />
+<img src="https://img.shields.io/badge/Maven-0D1117?style=for-the-badge&logo=apachemaven&logoColor=C71A36" />
+<img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" />
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" />
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" />
 
-\<p>
-\<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-\</p>
+<br/>
 
-### ⚙️ Backend Development
+## Featured Projects
 
-\<p>
-\<img src="[https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring%20MVC-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge\&logo=springsecurity\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge\&logo=hibernate\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JDBC-007396?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/JDBC-007396?style=for-the-badge\&logo=java\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/REST%20API-009688?style=for-the-badge](https://img.shields.io/badge/REST%20API-009688?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white](https://img.shields.io/badge/Spring%20Data%20JPA-6DB33F?style=for-the-badge\&logo=spring\&logoColor=white)"/>
-\</p>
+### 🚀 FLOWDOC – Enterprise Document Management & Approval System
+**Flagship Project**
 
-### 🎨 Frontend Development
+An enterprise-grade document management platform with secure authentication, role-based access control, and multi-level approval workflows.
 
-\<p>
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>
-\</p>
-
-### 🗄️ Database & Tools
-
-\<p>
-\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge\&logo=apachemaven\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge\&logo=intellijidea\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
-\</p>
-
----
-
-\<!-- FEATURED PROJECTS -->
-
-## 🚀 Featured Projects
-
-### 1. FLOWDOC – Enterprise Document Management & Approval System
-
-**Java | Spring Boot | Spring Security | React.js | MySQL**
-
-An enterprise-oriented document management platform designed to simplify document handling and multi-level approval workflows.
+**Tech Stack:** Java · Spring Boot · Spring Security · React.js · MySQL · Spring Data JPA · Hibernate · REST APIs
 
 **Key Features:**
+- Secure authentication and role-based access control
+- Document management with version tracking
+- Multi-level approval workflows
+- Department management
+- Audit logs
+- REST API architecture
 
-- 🔐 Secure authentication and role-based access control.
-- 📄 Document management and version tracking.
-- 🔄 Multi-level document approval workflows.
-- 🏢 Department-based organization.
-- 📊 Audit logs and activity tracking.
-- 🔗 RESTful API architecture.
-
-🔗 **Repository:** [FLOWDOC – Enterprise Document Management System](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
+🔗 [View Repository](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
 
 ---
 
-### 2. Driver Drowsiness Detection System
+### 🚗 Driver Drowsiness Detection System
 
-**Python | OpenCV | MediaPipe**
+A real-time computer vision system that detects driver drowsiness using facial landmark tracking and eye-closure monitoring.
 
-A computer vision project that detects driver eye closure and generates alerts to help identify possible drowsiness.
+**Tech Stack:** Python · OpenCV · MediaPipe
 
 **Key Features:**
+- Facial landmark detection
+- Eye Aspect Ratio (EAR) calculation
+- Baseline calibration
+- Eye-closure monitoring
+- Drowsiness alert system
 
-- Facial landmark detection.
-- Eye Aspect Ratio (EAR) calculation.
-- Baseline calibration.
-- Eye-closure monitoring.
-- Alert generation.
-
-🔗 **Repository:** [Driver Drowsiness Detection System](https://github.com/Hanamanthkuri/Driver-Drowsiness-Detection-System)
-
----
-
-### 3. Student Management REST API
-
-**Java | Spring Boot | Spring Data JPA | MySQL**
-
-A backend application for managing student information through RESTful APIs.
-
-**Key Features:**
-
-- CRUD operations.
-- REST API development.
-- Database integration.
-- Layered backend architecture.
-
-🔗 **Repository:** [Student Management API](https://github.com/Hanamanthkuri/spring-boot-student-management-api)
+🔗 [View Repository](https://github.com/Hanamanthkuri/Driver-Drowsiness-Detection-System)
 
 ---
 
-### 4. E-Commerce Learning Project
+### 📚 Student Management REST API
 
-**HTML | CSS | JavaScript | Local Storage**
+A RESTful backend service for managing student records.
 
-A frontend e-commerce learning application demonstrating core web development concepts.
+**Tech Stack:** Java · Spring Boot · Spring Data JPA · MySQL
 
-**Key Features:**
-
-- Product presentation.
-- JavaScript-based interactions.
-- Local storage.
-- Interactive user interface.
-
-🔗 **Repository:** [E-Commerce Learning Project](https://github.com/Hanamanthkuri/E-commerce-learning)
+🔗 [View Repository](https://github.com/Hanamanthkuri/spring-boot-student-management-api)
 
 ---
 
-### 5. Social Network Analysis
+### 🛒 E-Commerce Learning Project
 
-**Programming | Data Structures | Network Analysis**
+A front-end e-commerce project built to practice core web development concepts.
 
-A project exploring relationships and connections in social networks.
+**Tech Stack:** HTML · CSS · JavaScript · Local Storage
 
-🔗 **Repository:** [Social Network Analysis](https://github.com/Hanamanthkuri/Social-Network-Analysis)
-
----
-
-\<!-- GITHUB STATISTICS -->
-
-## 📊 GitHub Statistics
-
-\<div align="center">
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=Hanamanthkuri&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Hanamanthkuri\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />
-
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Hanamanthkuri&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Hanamanthkuri\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\<br/>\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=Hanamanthkuri&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Hanamanthkuri\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
+🔗 [View Repository](https://github.com/Hanamanthkuri/E-commerce-learning)
 
 ---
 
-\<!-- DEVELOPMENT FOCUS -->
+### 🔗 Social Network Analysis
 
-## 🏆 My Development Focus
+A project exploring network analysis concepts and techniques.
 
-```text
-Java & Object-Oriented Programming  ██████████
-Spring Boot & REST APIs             █████████░
-SQL & Database Management           ████████░░
-React.js & Frontend Development     ███████░░░
-Git & GitHub                        ████████░░
-```
+🔗 [View Repository](https://github.com/Hanamanthkuri/Social-Network-Analysis)
 
-*Illustrative learning-focus indicators, not measured proficiency scores.*
+<br/>
 
----
+## GitHub Statistics
 
-\<!-- CURRENT GOALS -->
+<div align="center">
 
-## 🎯 Current Goals
+<img src="https://github-readme-stats.vercel.app/api?username=Hanamanthkuri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=00F5FF&text_color=C9D1D9" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hanamanthkuri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=C9D1D9" width="48%" />
 
-- Strengthen Java and advanced OOP concepts.
-- Build secure and scalable Spring Boot applications.
-- Improve React.js frontend development.
-- Practice Data Structures and Algorithms.
-- Learn software architecture and design patterns.
-- Develop industry-oriented full-stack projects.
-- Improve problem-solving and coding skills.
+<br/>
 
----
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hanamanthkuri&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=00F5FF&currStreakLabel=00F5FF" width="60%" />
 
-\<!-- CONNECT WITH ME -->
+<br/>
 
-## 🤝 Let's Connect
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hanamanthkuri&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F5FF&line=00F5FF&point=FFFFFF" width="90%" />
 
-\<div align="center">
+</div>
 
-\<a href="[https://github.com/Hanamanthkuri](https://github.com/Hanamanthkuri)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<br/>
 
-\<a href="mailto\:hanamanthkuri18\@gmail.com"> \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+## Currently Learning
 
-\<a href="[https://www.linkedin.com/feed/foryou/](https://www.linkedin.com/feed/foryou/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+- Advanced Spring Security implementations
+- Microservices architecture with Spring Boot
+- Deployment and CI/CD practices for full stack applications
+- System design fundamentals for scalable backend systems
 
-\<a href="[https://portfolio-coder-1bb4.vercel.app/](https://portfolio-coder-1bb4.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+<br/>
 
-\<br/>\<br/>
+## Let's Connect
 
-📧 **Email:** [hanamanthkuri18@gmail.com](mailto\:hanamanthkuri18@gmail.com)
+<div align="center">
 
-💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/feed/foryou/)
+<a href="https://github.com/Hanamanthkuri">
+  <img src="https://img.shields.io/badge/GitHub-Hanamanthkuri-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=000000" />
+</a>
+<a href="https://www.linkedin.com/feed/foryou/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=000000" />
+</a>
+<a href="mailto:hanamanthkuri18@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-hanamanthkuri18%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=000000" />
+</a>
+<a href="https://portfolio-coder-1bb4.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00F5FF&labelColor=000000" />
+</a>
 
-🐙 **GitHub:** [Hanamanthkuri](https://github.com/Hanamanthkuri)
+</div>
 
-🌐 **Portfolio:** [Visit My Portfolio](https://portfolio-coder-1bb4.vercel.app/)
+<br/>
 
-\<br/>\<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,100:0F2027&height=120&section=footer" width="100%"/>
 
-**Thanks for visiting my profile!** ⭐
-
-⭐ Feel free to explore my repositories and follow my development journey.
-
-\<!-- FOOTER -->
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:203A43,100:2C5364\&height=120\&section=footer)" width="100%" />
-
-\</div>
+<div align="center">
+  <i>Thanks for visiting my profile — let's build something great together!</i>
+</div>
