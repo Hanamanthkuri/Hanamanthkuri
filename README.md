@@ -101,6 +101,7 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 ### Database
 
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="40" />
+<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" height="40" />
 
 <br/>
 
@@ -112,7 +113,8 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 <img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" height="40" />
 <img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=000000&color=0D1117" height="40" />
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" height="40" />
-
+<img src="https://img.shields.io/badge/Eclipse-0D1117?style=for-the-badge&logo=eclipseide&logoColor=2C2255" height="40" />
+<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" height="40" />
 <!-- ============================================================ -->
 <!-- FEATURED PROJECTS                                             -->
 <!-- ============================================================ -->
