@@ -16,13 +16,15 @@
 <br/>
 
 <!-- SOCIAL / PORTFOLIO BADGES -->
+<div align="center">
+
 <a href="https://github.com/Hanamanthkuri">
   <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
 </a>
 <a href="https://portfolio-coder-1bb4.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
 </a>
-<a href="www.linkedin.com/in/hanamanth-kuri-b44327377">
+<a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
 </a>
 <a href="mailto:hanamanthkuri18@gmail.com">
@@ -30,6 +32,7 @@
 </a>
 
 </div>
+
 
 <br/>
 
