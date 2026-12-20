@@ -1,3 +1,4 @@
+
 <!-- ============================================================ -->
 <!-- HANAMANTH BHEEMAPPA KURI — GITHUB PROFILE README             -->
 <!-- Java Full Stack Developer Portfolio                          -->
@@ -10,13 +11,12 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Hanamanthkuri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Secure+Enterprise+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Secure+Enterprise+Applications" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <!-- SOCIAL / PORTFOLIO BADGES -->
-<div align="center">
 
 <a href="https://github.com/Hanamanthkuri">
   <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
@@ -33,23 +33,17 @@
 
 </div>
 
-
 <br/>
 
 <!-- ============================================================ -->
-<!-- ABOUT ME                                                      -->
+<!-- ABOUT ME -->
 <!-- ============================================================ -->
-
-## 🧑‍💻 About Me
 
 ## 👨‍💻 About Me
 
-I'm **Hanamanth Bheemappa Kuri**, an MCA student at
-**Amity University Bengaluru** and an aspiring
-**Java Full Stack Developer**.
+I'm **Hanamanth Bheemappa Kuri**, an MCA student at **Amity University Bengaluru** and an aspiring **Java Full Stack Developer**.
 
-I enjoy building web applications using Java, Spring Boot,
-React.js and relational databases.
+I enjoy building web applications using Java, Spring Boot, React.js and relational databases.
 
 My focus areas include:
 
@@ -59,64 +53,78 @@ My focus areas include:
 - Frontend development using React.js.
 - Authentication and role-based access control.
 
-🎯 Currently seeking **Java Developer Internships**
-and **Entry-Level Java Full Stack Developer opportunities**.
+🎯 Currently seeking **Java Developer Internships** and **Entry-Level Java Full Stack Developer opportunities**.
+
 <br/>
 
 ## 🎯 Career Goals
 
-- Grow into a **Java Full Stack Developer** role where I can contribute to real, production-level systems.
-- Build deeper expertise in **Spring Security, microservices, and system design**.
-- Work on **enterprise-grade applications** that demand scalability, security, and maintainability.
-- Keep improving how I design REST APIs and structure full stack applications end-to-end.
+- Grow into a Java Full Stack Developer role where I can contribute to real-world software projects.
+- Build deeper expertise in Spring Security, microservices and system design.
+- Work on enterprise applications that demand security and maintainability.
+- Continuously improve my backend and frontend development skills.
 
 <br/>
 
 ## 💼 Open to Opportunities
 
-> Open to **internships** and **entry-level Java Full Stack Developer roles** where I can apply my Spring Boot and React.js skills on real-world projects.
+I am actively looking for opportunities to start my professional software development career.
+
+- Java Developer Internships
+- Java Backend Developer Internships
+- Java Full Stack Developer – Fresher
+- Entry-Level Software Developer Roles
+
+I'm excited to learn from experienced developers, contribute to real-world projects and grow as a software engineer.
 
 <br/>
 
 <!-- ============================================================ -->
-<!-- TECHNICAL SKILLS                                              -->
+<!-- TECHNICAL SKILLS -->
 <!-- ============================================================ -->
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,js,python" height="50" alt="Programming Languages"/>
 
 <br/>
 
-### Backend Development
+### ⚙️ Backend Development
 
 <img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend Technologies"/>
 
+<br/>
+
+### 🎨 Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react" height="50" alt="Frontend Technologies"/>
 
 <br/>
 
-### Frontend Development
+### 🔗 API Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react" height="50" alt="Frontend Technologies"/>
+<img src="https://img.shields.io/badge/REST%20API-0D1117?style=for-the-badge&logoColor=00D9FF&labelColor=161B22" height="40" alt="REST API"/>
+
+<img src="https://skillicons.dev/icons?i=postman" height="50" alt="Postman"/>
+
 <br/>
 
-### Database
+### 🗄️ Databases
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="50" alt="Database Technologies"/>
 
-
 <br/>
 
-### Developer Tools
+### 🧰 Developer Tools & DevOps
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode,eclipse" height="50" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,maven,idea,vscode,eclipse,docker" height="50" alt="Developer Tools and DevOps"/>
 
 <br/>
 
 <!-- ============================================================ -->
-<!-- FEATURED PROJECTS                                             -->
+<!-- FEATURED PROJECTS -->
 <!-- ============================================================ -->
 
 ## 🚀 Featured Projects
@@ -125,25 +133,25 @@ and **Entry-Level Java Full Stack Developer opportunities**.
 
 **FLOWDOC – Enterprise Document Management & Approval System**
 
-An enterprise-grade full stack application for managing documents and approval workflows with secure, role-based access control.
+An enterprise-oriented full stack application for managing documents and approval workflows with secure, role-based access control.
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=flat-square&logo=springsecurity&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/React.js-0D1117?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1" />
-<img src="https://img.shields.io/badge/Hibernate-0D1117?style=flat-square&logo=hibernate&logoColor=BCA67B" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square&logo=fastapi&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=flat-square&logo=springsecurity&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/React.js-0D1117?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1"/>
+<img src="https://img.shields.io/badge/Hibernate-0D1117?style=flat-square&logo=hibernate&logoColor=BCA67B"/>
 
 **Key Features:**
-- Secure authentication and authorization
-- Role-based access control
-- Document management with versioning
-- Multi-level approval workflows
-- Department management
-- Audit logs
 
-🔗 **Repository:** [FLOWDOC-Enterprise-Document-Management-Approval-System](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
+- Secure authentication and authorization.
+- Role-based access control.
+- Document management with versioning.
+- Multi-level approval workflows.
+- Department management.
+- Audit logs.
+
+🔗 **Repository:** [FLOWDOC – Enterprise Document Management & Approval System](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
 
 ---
 
@@ -151,18 +159,19 @@ An enterprise-grade full stack application for managing documents and approval w
 
 A real-time computer vision application that monitors driver alertness through facial landmark tracking.
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/MediaPipe-0D1117?style=flat-square&logo=google&logoColor=7B61FF" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB"/>
+<img src="https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/MediaPipe-0D1117?style=flat-square&logo=google&logoColor=7B61FF"/>
 
 **Key Features:**
-- Real-time webcam monitoring
-- Eye closure detection
-- Eye Aspect Ratio (EAR) calculation
-- Personalized calibration
-- Alert notifications
 
-🔗 **Repository:** [Driver-Drowsiness-Detection-System](https://github.com/Hanamanthkuri/Driver-Drowsiness-Detection-System)
+- Real-time webcam monitoring.
+- Eye closure detection.
+- Eye Aspect Ratio (EAR) calculation.
+- Personalized calibration.
+- Alert notifications.
+
+🔗 **Repository:** [Driver Drowsiness Detection System](https://github.com/Hanamanthkuri/Driver-Drowsiness-Detection-System)
 
 ---
 
@@ -170,12 +179,12 @@ A real-time computer vision application that monitors driver alertness through f
 
 A backend project demonstrating REST API development and database integration using Spring Boot.
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=flat-square&logo=spring&logoColor=6DB33F" />
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1" />
+<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=flat-square&logo=spring&logoColor=6DB33F"/>
+<img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=4479A1"/>
 
-🔗 **Repository:** [spring-boot-student-management-api](https://github.com/Hanamanthkuri/spring-boot-student-management-api)
+🔗 **Repository:** [Spring Boot Student Management API](https://github.com/Hanamanthkuri/spring-boot-student-management-api)
 
 ---
 
@@ -183,52 +192,65 @@ A backend project demonstrating REST API development and database integration us
 
 A frontend development project built to practice core web development concepts.
 
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Local_Storage-0D1117?style=flat-square&logo=html5&logoColor=E34F26" />
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=E34F26"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=1572B6"/>
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E"/>
+<img src="https://img.shields.io/badge/Local_Storage-0D1117?style=flat-square&logo=html5&logoColor=E34F26"/>
 
-🔗 **Repository:** [E-commerce-learning](https://github.com/Hanamanthkuri/E-commerce-learning)
+🔗 **Repository:** [E-Commerce Learning Project](https://github.com/Hanamanthkuri/E-commerce-learning)
 
 <br/>
 
 <!-- ============================================================ -->
-<!-- GITHUB STATISTICS                                             -->
+<!-- EDUCATION -->
+<!-- ============================================================ -->
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**  
+Amity University Bengaluru
+
+**Bachelor of Computer Applications (BCA)**
+
+<br/>
+
+<!-- ============================================================ -->
+<!-- GITHUB STATISTICS -->
 <!-- ============================================================ -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hanamanthkuri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7B61FF&text_color=C9D1D9" width="48%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hanamanthkuri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" width="48%" alt="Top languages"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Hanamanthkuri&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=7B61FF&text_color=C9D1D9" width="48%" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hanamanthkuri&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9" width="48%" alt="Top Languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=Hanamanthkuri&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF" width="60%" alt="GitHub streak"/>
-
-<br/>
-
+<img src="https://streak-stats.demolab.com/?user=Hanamanthkuri&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=7B61FF&currStreakLabel=00D9FF" width="60%" alt="GitHub Streak"/>
 
 </div>
 
 <br/>
 
 <!-- ============================================================ -->
-<!-- CURRENT LEARNING                                              -->
+<!-- CURRENT LEARNING -->
 <!-- ============================================================ -->
 
-## 📚 Current Learning
+## 📚 Currently Learning
 
-- Advanced **Spring Security** implementations (JWT, role-based authorization)
-- **Microservices architecture** fundamentals with Spring Boot
-- **Database design and optimization** for relational systems
-- **Deployment and CI/CD** basics for full stack applications
+- Advanced Java and OOP concepts.
+- Spring Security (JWT authentication and authorization).
+- Microservices architecture fundamentals.
+- Database design and optimization.
+- Docker and containerization fundamentals.
+- Deployment and CI/CD basics.
 
 <br/>
 
 <!-- ============================================================ -->
-<!-- CONTACT                                                       -->
+<!-- CONTACT -->
 <!-- ============================================================ -->
 
 ## 📬 Contact Information
@@ -236,23 +258,26 @@ A frontend development project built to practice core web development concepts.
 <div align="center">
 
 <a href="https://github.com/Hanamanthkuri">
-  <img src="https://img.shields.io/badge/GitHub-Hanamanthkuri-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" />
+  <img src="https://img.shields.io/badge/GitHub-Hanamanthkuri-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
 </a>
-<a href="www.linkedin.com/in/hanamanth-kuri-b44327377">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" />
+<a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
 </a>
 <a href="mailto:hanamanthkuri18@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-hanamanthkuri18%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" height="40" />
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" height="40" alt="Email"/>
 </a>
 <a href="https://portfolio-coder-1bb4.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" />
+  <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
 </a>
 
 </div>
 
 <br/>
 
+<!-- ============================================================ -->
 <!-- FOOTER -->
+<!-- ============================================================ -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,50:0D1117,100:161B22&height=120&section=footer" width="100%" alt="Footer banner"/>
 
 <div align="center">
