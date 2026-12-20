@@ -19,16 +19,16 @@
 <!-- SOCIAL / PORTFOLIO BADGES -->
 
 <a href="https://github.com/Hanamanthkuri">
-  <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
 </a>
 <a href="https://portfolio-coder-1bb4.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
+  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
 </a>
 <a href="mailto:hanamanthkuri18@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" height="40" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email--0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" height="40" alt="Email"/>
 </a>
 
 </div>
