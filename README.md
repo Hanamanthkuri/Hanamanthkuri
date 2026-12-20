@@ -78,13 +78,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 <img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend stack"/>
 
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_MVC-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_Security-0D1117?style=for-the-badge&logo=springsecurity&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-0D1117?style=for-the-badge&logo=spring&logoColor=6DB33F" height="40" />
-<img src="https://img.shields.io/badge/Hibernate-0D1117?style=for-the-badge&logo=hibernate&logoColor=BCA67B" height="40" />
-<img src="https://img.shields.io/badge/JDBC-0D1117?style=for-the-badge&logo=java&logoColor=00D9FF" height="40" />
-<img src="https://img.shields.io/badge/REST_APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=00D9FF" height="40" />
 
 <br/>
 
@@ -92,18 +85,12 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 <img src="https://skillicons.dev/icons?i=react,html,css,js" height="50" alt="Frontend stack"/>
 
-<img src="https://img.shields.io/badge/React.js-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" height="40" />
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26" height="40" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6" height="40" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="40" />
-
 <br/>
 
 ### Database
 
 <img src="https://skillicons.dev/icons?i=mysql" height="50" alt="Database"/>
 
-<img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1" height="40" />
 
 <br/>
 
