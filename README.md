@@ -89,7 +89,7 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 ### Database
 
-<img src="https://skillicons.dev/icons?i=mysql" height="50" alt="Database"/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="50" alt="Database Technologies"/>
 
 
 <br/>
