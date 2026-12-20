@@ -1,40 +1,34 @@
 
-<!-- ============================================================ -->
-<!-- HANAMANTH BHEEMAPPA KURI — GITHUB PROFILE README             -->
-<!-- Java Full Stack Developer Portfolio                          -->
+
 <!-- ============================================================ -->
 
-<!-- HERO BANNER -->
+<!-- HANAMANTH BHEEMAPPA KURI | GITHUB PROFILE                    -->
+
+<!-- Java Full Stack Developer                                    -->
+
+<!-- ============================================================ -->
+
+<!-- ===================== HERO SECTION ===================== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:0D1117&height=220&section=header&text=Hanamanth%20Kuri&fontSize=42&fontColor=00D9FF&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descColor=7B61FF" width="100%" alt="Profile banner"/>
+<img  src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172A3A,100:0D1117&height=230&section=header&text=HANAMANTH%20KURI&fontSize=46&fontColor=00D9FF&fontAlignY=38&animation=fadeIn&desc=JAVA%20FULL%20STACK%20DEVELOPER&descSize=17&descColor=C9D1D9&descAlignY=58"  width="100%"  alt="Hanamanth Kuri - Java Full Stack Developer" />
 
-<!-- TYPING ANIMATION -->
-<a href="https://github.com/Hanamanthkuri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Secure+Enterprise+Applications" alt="Typing SVG"/>
-</a>
+  <br/>
 
-<br/>
+<img  src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Scalable+REST+APIs;Focused+on+Clean+Code+%26+Problem+Solving"  alt="Professional developer introduction" />
 
-<!-- SOCIAL / PORTFOLIO BADGES -->
+<br/><br/>
 
-<a href="https://github.com/Hanamanthkuri">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" alt="GitHub"/>
-</a>
-<a href="https://portfolio-coder-1bb4.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
-</a>
-<a href="mailto:hanamanthkuri18@gmail.com">
-  <img src="https://img.shields.io/badge/Email--0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" height="40" alt="Email"/>
-</a>
+  <a href="https://github.com/Hanamanthkuri">     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>   </a>   <a href="https://portfolio-coder-1bb4.vercel.app/">     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>   </a>   <a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>   </a>   <a href="mailto:hanamanthkuri18@gmail.com">     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>   </a>
+
+<br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=Hanamanthkuri&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 <br/>
-
 <!-- ============================================================ -->
 <!-- ABOUT ME -->
 <!-- ============================================================ -->
