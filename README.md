@@ -72,11 +72,6 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 <img src="https://skillicons.dev/icons?i=java,js,python,mysql" height="50" alt="Programming languages"/>
 
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00D9FF" height="40" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="40" />
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" height="40" />
-<img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00D9FF" height="40" />
-
 <br/>
 
 ### Backend Development
