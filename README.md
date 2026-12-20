@@ -103,13 +103,6 @@ I'm excited to learn from experienced developers, contribute to real-world proje
 
 <br/>
 
-### 🔗 API Development
-
-<img src="https://skillicons.dev/icons?i=postman" height="50" alt="Postman"/>
-<img src="https://img.shields.io/badge/REST_API-0D1117?style=for-the-badge&logo=fastapi&logoColor=00D9FF" height="40" alt="REST API"/>
-
-<br/>
-
 ### 🗄️ Databases
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="50" alt="Database Technologies"/>
@@ -118,8 +111,7 @@ I'm excited to learn from experienced developers, contribute to real-world proje
 
 ### 🧰 Developer Tools & DevOps
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,idea,vscode,eclipse,docker" height="50" alt="Developer Tools and DevOps"/>
-
+<img src="https://skillicons.dev/icons?i=git,github,maven,idea,vscode,eclipse,docker,postman" height="50" alt="Developer Tools and DevOps"/>
 <br/>
 
 <!-- ============================================================ -->
