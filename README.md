@@ -219,7 +219,6 @@ A frontend development project built to practice core web development concepts.
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hanamanthkuri&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=7B61FF&point=FFFFFF" width="90%" alt="Contribution activity graph"/>
 
 </div>
 
