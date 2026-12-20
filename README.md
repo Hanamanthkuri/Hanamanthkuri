@@ -22,7 +22,7 @@
 <a href="https://portfolio-coder-1bb4.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF&labelColor=161B22" height="40" alt="Portfolio"/>
 </a>
-<a href="https://www.linkedin.com/feed/foryou/">
+<a href="www.linkedin.com/in/hanamanth-kuri-b44327377">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" alt="LinkedIn"/>
 </a>
 <a href="mailto:hanamanthkuri18@gmail.com">
@@ -39,12 +39,25 @@
 
 ## 🧑‍💻 About Me
 
-I'm **Hanamanth Bheemappa Kuri**, a Java Full Stack Developer pursuing my **Master of Computer Applications (MCA)** at **Amity University Bengaluru**.
+## 👨‍💻 About Me
 
-My work is focused on **Java and Spring Boot backend engineering**, paired with **React.js** for building complete, usable applications. I'm particularly interested in **enterprise application development, REST API design, database management, and building applications with proper authentication and access control**.
+I'm **Hanamanth Bheemappa Kuri**, an MCA student at
+**Amity University Bengaluru** and an aspiring
+**Java Full Stack Developer**.
 
-I'm continuously strengthening my understanding of secure, scalable software architecture through hands-on project work rather than tutorials alone.
+I enjoy building web applications using Java, Spring Boot,
+React.js and relational databases.
 
+My focus areas include:
+
+- Backend development using Java and Spring Boot.
+- REST API development and integration.
+- Database management using MySQL and PostgreSQL.
+- Frontend development using React.js.
+- Authentication and role-based access control.
+
+🎯 Currently seeking **Java Developer Internships**
+and **Entry-Level Java Full Stack Developer opportunities**.
 <br/>
 
 ## 🎯 Career Goals
@@ -70,21 +83,20 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=java,js,python,mysql" height="50" alt="Programming languages"/>
+<img src="https://skillicons.dev/icons?i=java,js,python" height="50" alt="Programming Languages"/>
 
 <br/>
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend stack"/>
+<img src="https://skillicons.dev/icons?i=spring,hibernate" height="50" alt="Backend Technologies"/>
 
 
 <br/>
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,html,css,js" height="50" alt="Frontend stack"/>
-
+<img src="https://skillicons.dev/icons?i=html,css,js,react" height="50" alt="Frontend Technologies"/>
 <br/>
 
 ### Database
@@ -223,7 +235,7 @@ A frontend development project built to practice core web development concepts.
 <a href="https://github.com/Hanamanthkuri">
   <img src="https://img.shields.io/badge/GitHub-Hanamanthkuri-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF&labelColor=161B22" height="40" />
 </a>
-<a href="https://www.linkedin.com/feed/foryou/">
+<a href="www.linkedin.com/in/hanamanth-kuri-b44327377">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=161B22" height="40" />
 </a>
 <a href="mailto:hanamanthkuri18@gmail.com">
