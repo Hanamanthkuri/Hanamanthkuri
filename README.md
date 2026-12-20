@@ -10,7 +10,7 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://github.com/Hanamanthkuri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Secure+Enterprise+Applications;MCA+Student+%40+Amity+University+Bengaluru" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=800&color=00D9FF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Secure+Enterprise+Applications" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -96,7 +96,7 @@ I'm continuously strengthening my understanding of secure, scalable software arc
 
 ### Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode" height="50" alt="Developer tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,maven,postman,idea,vscode,eclipse" height="50" alt="Developer Tools"/>
 
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" height="40" />
 <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF" height="40" />
