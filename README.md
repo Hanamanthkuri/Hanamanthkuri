@@ -18,7 +18,7 @@
   <a href="https://github.com/Hanamanthkuri">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://portfolio-coder-1bb4.vercel.app/">
+  <a href="https://personalportfolio-wheat-one.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="https://www.linkedin.com/in/hanamanth-kuri-b44327377/">
@@ -250,7 +250,7 @@ I am interested in building reliable, maintainable, and scalable software applic
     <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
-  <a href="https://portfolio-coder-1bb4.vercel.app/">
+  <a href="https://personalportfolio-wheat-one.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
   </a>
 
