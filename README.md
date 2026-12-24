@@ -124,7 +124,7 @@ A full-stack enterprise application designed to manage organizational documents,
 - Department management.
 - Audit logging and activity tracking.
 
-🔗 **Repository:** [FLOWDOC – Enterprise Document Management & Approval System](https://github.com/Hanamanthkuri/FLOWDOC-Enterprise-Document-Management-Approval-System)
+🔗 **Repository:** [FLOWDOC – Enterprise Document Management & Approval System](https://github.com/Hanamanthkuri/flowdoc-enterprise-dms.git)
 
 ---
 
